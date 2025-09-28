@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  /* change existing breakpoints */
+  --breakpoint-sm: 300px;
+  /* mobile */
+  --breakpoint-md: 750px;
+  /* tablet */
+  --breakpoint-lg: 1024px;
+  /* laptop */
+  --breakpoint-xl: 1440px;
+  /* desktop */
+  --breakpoint-extrasmall:450px;
+  
+  --breakpoint-xxl: 1920px;
+  /* big screens */
+}
+
+/* Default: first image hidden, second image shown */
+.img-above-450 {
+  display: block;
+}
+
+.img-below-450 {
+  display: none;
+}
+
+/* For screens greater than 420px */
+@media (min-width: 451px) {
+  .img-above-450 {
+    display: block;
+  }
+
+  .img-below-450 {
+    display: none;
+  }
+}
+
+/* For screens less than or equal to 420px */
+@media (max-width: 450px) {
+  .img-above-450 {
+    display: none;
+  }
+
+  .img-below-450 {
+    display: block;
+  }
+}
+
+/* Hide horizontal scrollbar */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari, Opera */
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+.max-w-420 {
+  max-width: 420px;
+}
