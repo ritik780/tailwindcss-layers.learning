@@ -2,13 +2,10 @@
 
 <div align="center">
 
-![Layers Logo](src/LayersProject/asset0.jpeg)
-
 **A modern, responsive e-commerce website for premium mobile and laptop skins**
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Font Awesome](https://img.shields.io/badge/Font_Awesome-339AF0?style=for-the-badge&logo=font-awesome&logoColor=white)](https://fontawesome.com/)
 
 </div>
@@ -160,26 +157,6 @@ npm test
 2. **Content**: Update `src/index.html` for content changes
 3. **Assets**: Replace images in `src/LayersProject/` directory
 
-## 🤝 Contributing
-
-We welcome contributions! Please follow these steps:
-
-1. 🍴 **Fork** the repository
-2. 🌟 **Create** a feature branch (`git checkout -b feature/AmazingFeature`)
-3. 💾 **Commit** your changes (`git commit -m 'Add some AmazingFeature'`)
-4. 📤 **Push** to the branch (`git push origin feature/AmazingFeature`)
-5. 🔄 **Open** a Pull Request
-
-## 📄 License
-
-This project is licensed under the **ISC License** - see the [LICENSE](LICENSE) file for details.
-
-## 👨‍💻 Author
-
-**Your Name**
-- 🌐 GitHub: [@yourusername](https://github.com/yourusername)
-- 📧 Email: your.email@example.com
-- 💼 LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
 
 ## 🙏 Acknowledgments
 
@@ -187,14 +164,7 @@ This project is licensed under the **ISC License** - see the [LICENSE](LICENSE) 
 - **Font Awesome** for the beautiful icon library
 - **All contributors** who helped make this project better
 
-## 📊 Project Stats
 
-![GitHub stars](https://img.shields.io/github/stars/yourusername/layers-ecommerce?style=social)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/layers-ecommerce?style=social)
-![GitHub issues](https://img.shields.io/github/issues/yourusername/layers-ecommerce)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/yourusername/layers-ecommerce)
-
----
 
 <div align="center">
 
